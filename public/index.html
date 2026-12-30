@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="pl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Nothing Personal · TV</title><link rel="stylesheet" href="/tv.css"><script src="/tv.js" defer></script></head>
+<body><main>
+  <header><p class="eyebrow">NOTHING PERSONAL · WSPÓLNY STÓŁ</p><h1>Podłącz ekran TV</h1><p>Otwórz lobby w aplikacji hosta i wybierz <strong>Podłącz TV</strong>.</p></header>
+  <section id="pairing" class="pairing" aria-label="Parowanie">
+    <div class="qr"><img id="qr" alt="Kod QR do zeskanowania w aplikacji hosta" hidden></div>
+    <div><p>Zeskanuj QR telefonem hosta<br>lub wpisz w aplikacji ten kod:</p><p id="code" class="code">··· ···</p><p id="time"></p><p>TV i host muszą być w tej samej sieci Wi-Fi.</p></div>
+  </section>
+  <p id="status" role="status" aria-live="polite">Przygotowuję kod…</p>
+  <p><a id="open" hidden>Otwórz publiczny ekran gry</a></p>
+  <button id="retry" type="button">Nowy kod</button>
+  <footer>Dodaj tę stronę do zakładek TV. Internet służy do parowania; rozgrywka działa w sieci lokalnej.</footer>
+</main></body></html>
